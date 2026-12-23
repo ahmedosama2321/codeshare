@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CodeShare</title>
+</head>
+<body>
+  <header>
+    <strong>CodeShare</strong>
+    <span id="room"></span>
+    <span id="status" role="status">Connecting</span>
+    <ul id="users" aria-label="People in this room"></ul>
+    <label>Your name <input id="name" maxlength="20"></label>
+    <select id="language" aria-label="Language">
+      <option>javascript</option><option>typescript</option><option>python</option><option>cpp</option><option>java</option>
+    </select>
+    <button id="download">Download file</button>
+    <button id="share">Copy invite link</button>
+  </header>
+  <main id="editor"></main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "codeshare",
+  "version": "1.0.0",
+  "description": "Real-time collaborative code editor (Monaco + Yjs + WebSockets)",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"node --watch server.js\" \"vite\"",
+    "build": "vite build",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@y/websocket-server": "^0.1.1",
+    "express": "^4.22.3",
+    "monaco-editor": "^0.52.2",
+    "ws": "^8.23.4",
+    "y-monaco": "^0.1.6",
+    "y-websocket": "^3.0.0",
+    "yjs": "13.6"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.5",
+    "vite": "^6.4.6"
+  }
+}
